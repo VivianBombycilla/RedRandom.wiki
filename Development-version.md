@@ -32,6 +32,8 @@ Plays Pokemon Red Randomly in BizHawk Emulator. At least my 5th attempt hence th
 
 [.NET Color struct (for Graphics)](https://docs.microsoft.com/en-us/dotnet/api/system.drawing.color)
 
+[The future of Lua on BizHawk](https://github.com/TASVideos/BizHawk/issues/2260)
+
 ## Pokemon
 
 [List of locations by index number (Generation I)](https://bulbapedia.bulbagarden.net/wiki/List_of_locations_by_index_number_(Generation_I))
